@@ -34,6 +34,12 @@ set background=dark
 
 set hidden
 
+" path to swap files
+set directory^=~/.local/state/vim/swap//
+
+set undofile
+set undodir=~/.local/state/vim/undo//
+
 filetype off
 
 filetype plugin indent on
@@ -62,6 +68,7 @@ nnoremap <C-f> :NERDTreeFind<CR>
 let g:airline_multiline = 1
 let g:airline_powerline_fonts = 1
 let g:NERDTreeShowHidden = 1
+let g:NERDTreeQuitOnOpen = 1
 
 map <silent> ]w <Plug>CamelCaseMotion_w
 map <silent> ]e <Plug>CamelCaseMotion_e
